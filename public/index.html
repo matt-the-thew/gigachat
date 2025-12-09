@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>gigachat</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">Gigachat</div>
+      <p class="clients-total" id="clients-total">Clients connected:</p>
+    </header>
+    <main>
+      <div class="container">
+        <ul class="messagelist"></ul>
+        <form action="input" class="message-form" id="message-form">
+          <input type="text" name="" id="message-input" class="message-input" />
+        </form>
+      </div>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
